@@ -1,0 +1,6 @@
+Média:  30 
+Mediana:  30 
+Variância:  62.5 
+Desvio Padrão:  7.905694 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+     20      25      30      30      35      40 
